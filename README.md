@@ -113,19 +113,25 @@ The dashboard includes slicers for:
    Swiggy-Sales-Dashboard/
    
  │
+ 
  ├── Dashboard/
 
  │ └── Swiggy_Dashboard.xlsx
 
  │
+ 
  ├── Images/
+ 
  │ └── dashboard_preview.png
 
  │
+ 
  ├── Data/
+ 
  │ └── raw_data.xlsx
 
  │
+ 
  └── README.md
 
 
